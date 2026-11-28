@@ -429,6 +429,17 @@
       "status": "sent",
       "updated": "2026-11-27T19:39:11.980709+00:00"
     },
+    "digest:2026-11-28:1": {
+      "job": {
+        "at": "2026-11-28T09:00:00-06:00",
+        "body": "Cornerman \u2014 Saturday, November 28\nAll events in the next 48 hours; at least the next five when available.\n\n1. MMA MEXICO 10\nFirst broadcast: Sat Nov 28, 9:00 PM CST\nIncluded in your subscriptions\nLive event: Sat Nov 28, 9:00 PM CST \u2014 UFC Fight Pass (included)\n\n2. ONE SAMURAI 6\nScheduled: Wed Dec 02, 2:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n3. UFC BJJ 14: TACKETT VS WOJCIK\nFirst broadcast: Thu Dec 03, 7:00 PM CST\nIncluded in your subscriptions\nLive event: Thu Dec 03, 7:00 PM CST \u2014 UFC Fight Pass (included)\n\n4. BFL 89\nFirst broadcast: Thu Dec 03, 10:00 PM CST\nIncluded in your subscriptions\nLive event: Thu Dec 03, 10:00 PM CST \u2014 UFC Fight Pass (included)\n\n5. ONE Friday Fights 181 & The Inner Circle 41\nScheduled: Fri Dec 04, 5:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-11-28:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-11-28 (1/1)"
+      },
+      "status": "pending",
+      "updated": "2026-11-28T19:07:28.181765+00:00"
+    },
     "ufc-600060773:dayof": {
       "status": "sent",
       "updated": "2026-10-17T14:24:49.754476+00:00"
@@ -891,6 +902,15 @@
         "key": "digest:2026-11-27:1",
         "priority": "default",
         "title": "Cornerman morning \u2014 2026-11-27 (1/1)"
+      }
+    ],
+    "2026-11-28": [
+      {
+        "at": "2026-11-28T09:00:00-06:00",
+        "body": "Cornerman \u2014 Saturday, November 28\nAll events in the next 48 hours; at least the next five when available.\n\n1. MMA MEXICO 10\nFirst broadcast: Sat Nov 28, 9:00 PM CST\nIncluded in your subscriptions\nLive event: Sat Nov 28, 9:00 PM CST \u2014 UFC Fight Pass (included)\n\n2. ONE SAMURAI 6\nScheduled: Wed Dec 02, 2:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n3. UFC BJJ 14: TACKETT VS WOJCIK\nFirst broadcast: Thu Dec 03, 7:00 PM CST\nIncluded in your subscriptions\nLive event: Thu Dec 03, 7:00 PM CST \u2014 UFC Fight Pass (included)\n\n4. BFL 89\nFirst broadcast: Thu Dec 03, 10:00 PM CST\nIncluded in your subscriptions\nLive event: Thu Dec 03, 10:00 PM CST \u2014 UFC Fight Pass (included)\n\n5. ONE Friday Fights 181 & The Inner Circle 41\nScheduled: Fri Dec 04, 5:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-11-28:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-11-28 (1/1)"
       }
     ]
   },
