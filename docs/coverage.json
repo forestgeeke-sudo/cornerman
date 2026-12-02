@@ -1,42 +1,42 @@
 {
- "verifiedAt": "2026-12-01T12:17:01Z",
+ "verifiedAt": "2026-12-02T02:11:42Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261201-20270530",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261202-20270531",
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261201-20270530",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261202-20270531",
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261201-20270530",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261202-20270531",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261201-20270530",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261202-20270531",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -45,7 +45,7 @@
    "status": "ok",
    "found": 6,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -80,12 +80,12 @@
   {
    "provider": "lux",
    "url": "https://luxfightleague.com/eventos/",
-   "status": "degraded",
+   "status": "failed",
    "found": 0,
    "retained": 0,
    "lastSuccess": null,
    "errors": [
-    "https://luxfightleague.com/eventos/lux-063-queretaro/"
+    "ValueError: Lux calendar event links missing"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -114,16 +114,16 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
    "provider": "ufc-bjj",
    "url": "https://www.ufc.com/ufcbjj",
    "status": "ok",
-   "found": 1,
+   "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -132,7 +132,7 @@
    "status": "ok",
    "found": 19,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   },
   {
@@ -141,7 +141,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-01T12:17:01Z",
+   "lastSuccess": "2026-12-02T02:11:42Z",
    "errors": []
   }
  ],
