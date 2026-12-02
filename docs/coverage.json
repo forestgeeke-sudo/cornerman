@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-02T02:11:42Z",
+ "verifiedAt": "2026-12-02T11:18:26Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -36,16 +36,16 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 6,
+   "found": 7,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -80,12 +80,12 @@
   {
    "provider": "lux",
    "url": "https://luxfightleague.com/eventos/",
-   "status": "failed",
+   "status": "degraded",
    "found": 0,
    "retained": 0,
    "lastSuccess": null,
    "errors": [
-    "ValueError: Lux calendar event links missing"
+    "https://luxfightleague.com/eventos/lux-063-queretaro/"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -114,7 +114,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -132,7 +132,7 @@
    "status": "ok",
    "found": 19,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   },
   {
@@ -141,7 +141,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-02T02:11:42Z",
+   "lastSuccess": "2026-12-02T11:18:26Z",
    "errors": []
   }
  ],
@@ -301,10 +301,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 6,
+   "events": 7,
    "next30Days": 5,
    "watchable": 0,
-   "unconfirmed": 6,
+   "unconfirmed": 7,
    "sources": [
     "one"
    ],
