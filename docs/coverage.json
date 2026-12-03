@@ -1,51 +1,51 @@
 {
- "verifiedAt": "2026-12-02T11:18:26Z",
+ "verifiedAt": "2026-12-03T07:04:54Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261202-20270531",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261203-20270601",
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261202-20270531",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261203-20270601",
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261202-20270531",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261203-20270601",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261202-20270531",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261203-20270601",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 7,
-   "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "found": 6,
+   "retained": 1,
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -114,7 +114,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -132,7 +132,7 @@
    "status": "ok",
    "found": 19,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   },
   {
@@ -141,7 +141,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-02T11:18:26Z",
+   "lastSuccess": "2026-12-03T07:04:54Z",
    "errors": []
   }
  ],
@@ -301,10 +301,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 7,
-   "next30Days": 5,
+   "events": 6,
+   "next30Days": 4,
    "watchable": 0,
-   "unconfirmed": 7,
+   "unconfirmed": 6,
    "sources": [
     "one"
    ],
