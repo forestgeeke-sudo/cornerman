@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-04T07:51:13Z",
+ "verifiedAt": "2026-12-04T17:27:07Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -36,7 +36,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -44,8 +44,8 @@
    "url": "https://www.onefc.com/events/",
    "status": "ok",
    "found": 6,
-   "retained": 2,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "retained": 1,
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -114,7 +114,7 @@
    "status": "ok",
    "found": 0,
    "retained": 1,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -123,7 +123,7 @@
    "status": "ok",
    "found": 0,
    "retained": 2,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -132,7 +132,7 @@
    "status": "ok",
    "found": 17,
    "retained": 2,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   },
   {
@@ -141,7 +141,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-04T07:51:13Z",
+   "lastSuccess": "2026-12-04T17:27:07Z",
    "errors": []
   }
  ],
@@ -181,15 +181,12 @@
   },
   {
    "promotion": "Battlefield Fight League",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
+   "events": 0,
+   "next30Days": 0,
+   "watchable": 0,
    "unconfirmed": 0,
-   "sources": [
-    "bfl",
-    "fightpass"
-   ],
-   "gap": null
+   "sources": [],
+   "gap": "No upcoming listing verified by connected calendars; not proof of no events"
   },
   {
    "promotion": "Borroka Xfc",
@@ -387,15 +384,12 @@
   },
   {
    "promotion": "UFC BJJ",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
+   "events": 0,
+   "next30Days": 0,
+   "watchable": 0,
    "unconfirmed": 0,
-   "sources": [
-    "fightpass",
-    "ufc-bjj"
-   ],
-   "gap": null
+   "sources": [],
+   "gap": "No upcoming listing verified by connected calendars; not proof of no events"
   },
   {
    "promotion": "UFC Fight Pass Invitational",
