@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-05T07:37:39Z",
+ "verifiedAt": "2026-12-05T17:29:40Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -36,7 +36,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -44,8 +44,8 @@
    "url": "https://www.onefc.com/events/",
    "status": "ok",
    "found": 5,
-   "retained": 2,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "retained": 1,
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 4,
    "retained": 1,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -113,8 +113,8 @@
    "url": "https://battlefieldfl.com/bfl-event-type/upcoming-events/",
    "status": "ok",
    "found": 0,
-   "retained": 1,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -122,8 +122,8 @@
    "url": "https://www.ufc.com/ufcbjj",
    "status": "ok",
    "found": 0,
-   "retained": 2,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -131,8 +131,8 @@
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
    "found": 13,
-   "retained": 6,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "retained": 4,
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   },
   {
@@ -141,7 +141,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-05T07:37:39Z",
+   "lastSuccess": "2026-12-05T17:29:40Z",
    "errors": []
   }
  ],
@@ -200,22 +200,11 @@
    "gap": null
   },
   {
-   "promotion": "Budo Sento Championship",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
-   ],
-   "gap": null
-  },
-  {
    "promotion": "CFFC",
-   "events": 5,
-   "next30Days": 4,
+   "events": 4,
+   "next30Days": 3,
    "watchable": 0,
-   "unconfirmed": 5,
+   "unconfirmed": 4,
    "sources": [
     "cffc"
    ],
@@ -256,9 +245,9 @@
   },
   {
    "promotion": "Fury Fighting Championship",
-   "events": 3,
-   "next30Days": 3,
-   "watchable": 3,
+   "events": 2,
+   "next30Days": 2,
+   "watchable": 2,
    "unconfirmed": 0,
    "sources": [
     "fightpass"
@@ -298,10 +287,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 6,
+   "events": 5,
    "next30Days": 3,
    "watchable": 0,
-   "unconfirmed": 6,
+   "unconfirmed": 5,
    "sources": [
     "one"
    ],
@@ -337,28 +326,6 @@
    "unconfirmed": 0,
    "sources": [],
    "gap": "No upcoming listing verified by connected calendars; not proof of no events"
-  },
-  {
-   "promotion": "Shooto Brazil",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
-   ],
-   "gap": null
-  },
-  {
-   "promotion": "Tuff-N-Uff",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
-   ],
-   "gap": null
   },
   {
    "promotion": "UAE Warriors",
