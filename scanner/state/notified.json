@@ -473,6 +473,17 @@
       "status": "sent",
       "updated": "2026-12-05T17:29:58.222562+00:00"
     },
+    "digest:2026-12-06:1": {
+      "job": {
+        "at": "2026-12-06T09:00:00-06:00",
+        "body": "Cornerman \u2014 Sunday, December 06\nAll events in the next 48 hours; at least the next five when available.\n\n1. FURY FC 126\nFirst broadcast: Sun Dec 06, 4:30 PM CST\nIncluded in your subscriptions\nLive event: Sun Dec 06, 4:30 PM CST \u2014 UFC Fight Pass (included)\n\n2. 559 FIGHTS: 129\nFirst broadcast: Sun Dec 06, 8:00 PM CST\nIncluded in your subscriptions\nLive event: Sun Dec 06, 8:00 PM CST \u2014 UFC Fight Pass (included)\n\n3. ONE Friday Fights 182 & The Inner Circle 42\nScheduled: Fri Dec 11, 5:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n4. ARES 46\nFirst broadcast: Fri Dec 11, 1:00 PM CST\nIncluded in your subscriptions\nLive event: Fri Dec 11, 1:00 PM CST \u2014 UFC Fight Pass (included)\n\n5. WOW 35\nFirst broadcast: Sat Dec 12, 2:00 PM CST\nIncluded in your subscriptions\nLive event: Sat Dec 12, 2:00 PM CST \u2014 UFC Fight Pass (included)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-12-06:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-12-06 (1/1)"
+      },
+      "status": "pending",
+      "updated": "2026-12-06T13:57:00.155033+00:00"
+    },
     "ufc-600061267:eve": {
       "job": {
         "at": "2026-10-23T12:00:00-05:00",
