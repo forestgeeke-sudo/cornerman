@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-06T07:24:48Z",
+ "verifiedAt": "2026-12-06T13:56:45Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 7,
    "retained": 1,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -36,7 +36,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -45,7 +45,7 @@
    "status": "ok",
    "found": 5,
    "retained": 1,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -80,12 +80,12 @@
   {
    "provider": "lux",
    "url": "https://luxfightleague.com/eventos/",
-   "status": "failed",
+   "status": "degraded",
    "found": 0,
    "retained": 0,
    "lastSuccess": null,
    "errors": [
-    "ValueError: Lux calendar event links missing"
+    "https://luxfightleague.com/eventos/lux-063-queretaro/"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 4,
    "retained": 1,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -125,7 +125,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 11,
    "retained": 6,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   },
   {
@@ -143,7 +143,7 @@
    "status": "ok",
    "found": 7,
    "retained": 2,
-   "lastSuccess": "2026-12-06T07:24:48Z",
+   "lastSuccess": "2026-12-06T13:56:45Z",
    "errors": []
   }
  ],
