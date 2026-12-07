@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-07T07:58:50Z",
+ "verifiedAt": "2026-12-07T16:16:59Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 7,
    "retained": 1,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -36,7 +36,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -45,7 +45,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
@@ -125,42 +125,29 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
    "provider": "fightpass",
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
-   "found": 9,
+   "found": 10,
    "retained": 4,
-   "lastSuccess": "2026-12-07T07:58:50Z",
+   "lastSuccess": "2026-12-07T16:16:59Z",
    "errors": []
   },
   {
    "provider": "ufc",
    "url": "https://www.ufc.com/events",
-   "status": "degraded",
-   "found": 7,
+   "status": "ok",
+   "found": 8,
    "retained": 2,
-   "lastSuccess": "2026-12-06T20:25:34Z",
-   "errors": [
-    "https://www.ufc.com/event/ufc-fight-night-february-27-2027: ValueError"
-   ]
+   "lastSuccess": "2026-12-07T16:16:59Z",
+   "errors": []
   }
  ],
  "promotions": [
-  {
-   "promotion": "559 Fights:",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
-   ],
-   "gap": null
-  },
   {
    "promotion": "ARES FC",
    "events": 1,
@@ -205,12 +192,13 @@
   },
   {
    "promotion": "CFFC",
-   "events": 4,
-   "next30Days": 3,
-   "watchable": 0,
+   "events": 5,
+   "next30Days": 4,
+   "watchable": 1,
    "unconfirmed": 4,
    "sources": [
-    "cffc"
+    "cffc",
+    "fightpass"
    ],
    "gap": null
   },
@@ -329,9 +317,9 @@
   },
   {
    "promotion": "UFC",
-   "events": 7,
+   "events": 8,
    "next30Days": 1,
-   "watchable": 7,
+   "watchable": 8,
    "unconfirmed": 0,
    "sources": [
     "espn:ufc",
