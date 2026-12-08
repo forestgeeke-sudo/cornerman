@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generated": "2026-12-07T16:16:59Z",
+ "generated": "2026-12-08T01:55:11Z",
  "region": "US",
  "timezone": "America/Chicago",
  "subscriptions": [
@@ -18,38 +18,38 @@
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261207-20270605",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261208-20270606",
    "status": "ok",
    "found": 7,
-   "retained": 1,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261207-20270605",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261208-20270606",
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261207-20270605",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261208-20270606",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261207-20270605",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261208-20270606",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -58,7 +58,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -67,7 +67,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -76,7 +76,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -118,7 +118,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -138,7 +138,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -146,8 +146,8 @@
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
    "found": 10,
-   "retained": 4,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "retained": 2,
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   },
   {
@@ -155,8 +155,8 @@
    "url": "https://www.ufc.com/events",
    "status": "ok",
    "found": 8,
-   "retained": 2,
-   "lastSuccess": "2026-12-07T16:16:59Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-08T01:55:11Z",
    "errors": []
   }
  ],
@@ -190,12 +190,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-182/",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-182/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed",
@@ -230,7 +230,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/320998",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -258,12 +258,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-12T00:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/320998",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -296,7 +296,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/320999",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -324,12 +324,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-13T01:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/320999",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -361,7 +361,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-335",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -382,7 +382,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-335",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -411,7 +411,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-335",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -522,6 +522,32 @@
     {
      "order": 4,
      "slot": "undercard",
+     "weight": "Catch Weight",
+     "fighters": [
+      "King Green",
+      "Jared Gordon"
+     ],
+     "watch": [
+      {
+       "name": "Paramount+",
+       "url": "https://www.paramountplus.com/",
+       "kind": "streaming"
+      }
+     ],
+     "portraits": [
+      {
+       "name": "King Green",
+       "url": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/2502364.png&w=350&h=254"
+      },
+      {
+       "name": "Jared Gordon",
+       "url": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/3894823.png&w=350&h=254"
+      }
+     ]
+    },
+    {
+     "order": 5,
+     "slot": "undercard",
      "weight": "Light Heavyweight",
      "fighters": [
       "Chris Ewert",
@@ -546,7 +572,7 @@
      ]
     },
     {
-     "order": 5,
+     "order": 6,
      "slot": "undercard",
      "weight": "Bantamweight",
      "fighters": [
@@ -572,7 +598,7 @@
      ]
     },
     {
-     "order": 6,
+     "order": 7,
      "slot": "undercard",
      "weight": "Lightweight",
      "fighters": [
@@ -598,7 +624,7 @@
      ]
     },
     {
-     "order": 7,
+     "order": 8,
      "slot": "undercard",
      "weight": "Bantamweight",
      "fighters": [
@@ -624,7 +650,7 @@
      ]
     },
     {
-     "order": 8,
+     "order": 9,
      "slot": "undercard",
      "weight": "Light Heavyweight",
      "fighters": [
@@ -650,7 +676,7 @@
      ]
     },
     {
-     "order": 9,
+     "order": 10,
      "slot": "undercard",
      "weight": "W Bantamweight",
      "fighters": [
@@ -676,7 +702,33 @@
      ]
     },
     {
-     "order": 10,
+     "order": 11,
+     "slot": "undercard",
+     "weight": "W Strawweight",
+     "fighters": [
+      "Angela Hill",
+      "Shanelle Dyer"
+     ],
+     "watch": [
+      {
+       "name": "Paramount+",
+       "url": "https://www.paramountplus.com/",
+       "kind": "streaming"
+      }
+     ],
+     "portraits": [
+      {
+       "name": "Angela Hill",
+       "url": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/3115931.png&w=350&h=254"
+      },
+      {
+       "name": "Shanelle Dyer",
+       "url": "https://a.espncdn.com/combiner/i?img=/i/headshots/mma/players/full/5157674.png&w=350&h=254"
+      }
+     ]
+    },
+    {
+     "order": 12,
      "slot": "undercard",
      "weight": "Flyweight",
      "fighters": [
@@ -715,22 +767,22 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-335",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600061401/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/319731",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-335",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "scheduledEnd": "2026-12-13T00:00:00Z",
@@ -745,16 +797,16 @@
    "sport": "mma",
    "tier": "other",
    "headline": "ANTHONY PETTIS FC 27",
-   "date": "2026-12-14T00:00:00Z",
+   "date": "2026-12-14T01:00:00Z",
    "eventDay": "2026-12-14",
    "datePrecision": "time",
    "scheduledStart": null,
-   "earliestBroadcastStart": "2026-12-14T00:00:00Z",
+   "earliestBroadcastStart": "2026-12-14T01:00:00Z",
    "mainCardStart": null,
    "segments": [
     {
      "name": "Live event",
-     "start": "2026-12-14T00:00:00Z",
+     "start": "2026-12-14T01:00:00Z",
      "platforms": [
       {
        "name": "UFC Fight Pass",
@@ -766,7 +818,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/321000",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -792,14 +844,14 @@
    "link": "https://ufcfightpass.com/live/321000",
    "note": null,
    "status": "scheduled",
-   "scheduledEnd": "2026-12-14T05:00:00Z",
+   "scheduledEnd": "2026-12-14T06:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/321000",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -828,12 +880,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "cffc",
      "url": "https://cffc.tv/tickets/cage-fury-2026-hall-of-fame-dinner-ceremony-tickets-december-18-2026-the-balcony-hard-rock-casino-atlantic-city",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -866,7 +918,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/321570",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -894,12 +946,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-18T08:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/321570",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -933,12 +985,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-183/",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-183/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed",
@@ -974,12 +1026,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/onefightnight50/",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/onefightnight50/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed",
@@ -1022,7 +1074,7 @@
       }
      ],
      "sourceUrl": "https://www.lfa.com/event/lfa-248/",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1057,12 +1109,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "lfa",
      "url": "https://www.lfa.com/event/lfa-248/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "other_service"
@@ -1095,7 +1147,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/321001",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1123,12 +1175,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-19T09:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/321001",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -1161,7 +1213,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/321003",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1189,12 +1241,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-19T15:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/321003",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -1603,12 +1655,12 @@
    "note": null,
    "link": "https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:pfl",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600061422/league/pfl",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed",
@@ -1634,7 +1686,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cage-fury-163-december-19-2026-hard-rock-casino-atlantic-city-mma-fights-show-fan-experience",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2026-12-19T23:00:00Z",
@@ -1647,7 +1699,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cage-fury-163-december-19-2026-hard-rock-casino-atlantic-city-mma-fights-show-fan-experience",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2026-12-20T01:00:00Z",
@@ -1666,12 +1718,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "cffc",
      "url": "https://cffc.tv/tickets/cage-fury-163-december-19-2026-hard-rock-casino-atlantic-city-mma-fights-show-fan-experience",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -1704,7 +1756,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/321004",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1732,12 +1784,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-20T07:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/321004",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -1749,16 +1801,16 @@
    "sport": "combat_sports",
    "tier": "other",
    "headline": "PANCRASE 369",
-   "date": "2026-12-20T05:00:00Z",
+   "date": "2026-12-20T04:30:00Z",
    "eventDay": "2026-12-20",
    "datePrecision": "time",
    "scheduledStart": null,
-   "earliestBroadcastStart": "2026-12-20T05:00:00Z",
+   "earliestBroadcastStart": "2026-12-20T04:30:00Z",
    "mainCardStart": null,
    "segments": [
     {
      "name": "Live event",
-     "start": "2026-12-20T05:00:00Z",
+     "start": "2026-12-20T04:30:00Z",
      "platforms": [
       {
        "name": "UFC Fight Pass",
@@ -1770,7 +1822,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/321006",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1796,14 +1848,14 @@
    "link": "https://ufcfightpass.com/live/321006",
    "note": null,
    "status": "scheduled",
-   "scheduledEnd": "2026-12-20T10:00:00Z",
+   "scheduledEnd": "2026-12-20T09:30:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/321006",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -1827,7 +1879,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cffc-bjj-cage-fury-pro-grappling-19-december-29-2026-2300-arena-philadelphia-pa-bjj-jiu-jitsu-matches-show",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2026-12-30T00:00:00Z",
@@ -1840,7 +1892,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cffc-bjj-cage-fury-pro-grappling-19-december-29-2026-2300-arena-philadelphia-pa-bjj-jiu-jitsu-matches-show",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2026-12-30T02:00:00Z",
@@ -1859,12 +1911,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "cffc",
      "url": "https://cffc.tv/tickets/cffc-bjj-cage-fury-pro-grappling-19-december-29-2026-2300-arena-philadelphia-pa-bjj-jiu-jitsu-matches-show",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -1897,7 +1949,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/323513",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1925,12 +1977,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-30T07:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/323513",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -1971,7 +2023,7 @@
       }
      ],
      "sourceUrl": "https://www.lfa.com/event/lfa-249-prior-lake-minnesota/",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2006,12 +2058,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "lfa",
      "url": "https://www.lfa.com/event/lfa-249-prior-lake-minnesota/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "other_service"
@@ -2045,12 +2097,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-samurai-7/",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-samurai-7/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed",
@@ -2084,7 +2136,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2105,7 +2157,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2479,17 +2531,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062421/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included",
@@ -2523,7 +2575,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2544,7 +2596,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2866,17 +2918,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included",
@@ -2902,7 +2954,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cage-fury-164-january-29-2027-hard-rock-casino-northern-indiana-mma-fights-show-event-tickets-things-to-do",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2027-01-30T00:00:00Z",
@@ -2915,7 +2967,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cage-fury-164-january-29-2027-hard-rock-casino-northern-indiana-mma-fights-show-event-tickets-things-to-do",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2027-01-30T02:00:00Z",
@@ -2934,12 +2986,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "cffc",
      "url": "https://cffc.tv/tickets/cage-fury-164-january-29-2027-hard-rock-casino-northern-indiana-mma-fights-show-event-tickets-things-to-do",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -2979,7 +3031,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3000,7 +3052,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3021,7 +3073,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3299,17 +3351,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-336",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included",
@@ -3340,12 +3392,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-114-sydney/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -3377,7 +3429,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3398,7 +3450,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3668,17 +3720,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062420/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included",
@@ -3709,12 +3761,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-115-geelong/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -3746,7 +3798,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3767,7 +3819,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3855,17 +3907,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included",
@@ -3896,12 +3948,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-116-perth/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -3933,7 +3985,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-337",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3954,7 +4006,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-337",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -4068,17 +4120,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-337",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-337",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included",
@@ -4113,7 +4165,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -4134,7 +4186,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z",
+     "verifiedAt": "2026-12-08T01:55:11Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -4161,12 +4213,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "included"
@@ -4195,12 +4247,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-117-gold-coast/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed"
@@ -4234,12 +4286,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one174/",
    "sourceStale": false,
-   "lastSeen": "2026-12-07T16:16:59Z",
+   "lastSeen": "2026-12-08T01:55:11Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one174/",
-     "verifiedAt": "2026-12-07T16:16:59Z"
+     "verifiedAt": "2026-12-08T01:55:11Z"
     }
    ],
    "availability": "unconfirmed",
