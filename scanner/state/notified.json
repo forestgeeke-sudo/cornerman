@@ -1,16 +1,5 @@
 {
   "deliveries": {
-    "digest:2026-10-24:1": {
-      "job": {
-        "at": "2026-10-24T09:00:00-05:00",
-        "body": "Cornerman \u2014 Saturday, October 24\nAll events in the next 48 hours; at least the next five when available.\n\n1. WOW 33\nFirst broadcast: Sat Oct 24, 2:45 PM CDT\nIncluded in your subscriptions\nLive event: Sat Oct 24, 2:45 PM CDT \u2014 UFC Fight Pass (included)\n\n2. PETER WELCH\u2019S ATHLETICS: RISING STARS BOXING\nFirst broadcast: Sat Oct 24, 6:00 PM CDT\nIncluded in your subscriptions\nLive event: Sat Oct 24, 6:00 PM CDT \u2014 UFC Fight Pass (included)\n\n3. TUFF-N-UFF 158\nFirst broadcast: Sat Oct 24, 9:00 PM CDT\nIncluded in your subscriptions\nLive event: Sat Oct 24, 9:00 PM CDT \u2014 UFC Fight Pass (included)\n\n4. APFC: IFL 4\nFirst broadcast: Sun Oct 25, 11:00 AM CDT\nIncluded in your subscriptions\nLive event: Sun Oct 25, 11:00 AM CDT \u2014 UFC Fight Pass (included)\n\n5. FURY AS 62\nFirst broadcast: Sun Oct 25, 1:00 PM CDT\nMain card: Sun Oct 25, 1:00 PM CDT\nViewing access unconfirmed\nMain card: Sun Oct 25, 1:00 PM CDT \u2014 Clear Life (unconfirmed)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
-        "key": "digest:2026-10-24:1",
-        "priority": "default",
-        "title": "Cornerman morning \u2014 2026-10-24 (1/1)"
-      },
-      "status": "sent",
-      "updated": "2026-10-24T14:53:29.439747+00:00"
-    },
     "digest:2026-10-25:1": {
       "job": {
         "at": "2026-10-25T09:00:00-05:00",
@@ -472,17 +461,6 @@
       },
       "status": "sent",
       "updated": "2026-12-07T16:17:15.012710+00:00"
-    },
-    "ufc-600061267:imminent": {
-      "job": {
-        "at": "2026-10-24T12:30:00+00:00",
-        "body": "UFC 333\nFirst broadcast: Sat Oct 24, 9:00 AM CDT\nMain card: Sat Oct 24, 1:00 PM CDT\nIncluded in your subscriptions\nMain card: Sat Oct 24, 1:00 PM CDT \u2014 Paramount+ (included)\nPrelims: Sat Oct 24, 11:00 AM CDT \u2014 Paramount+ (included)\nEarly prelims: Sat Oct 24, 9:00 AM CDT \u2014 Paramount+ (included), UFC Fight Pass (included)\nhttps://forestgeeke-sudo.github.io/cornerman/",
-        "key": "ufc-600061267:imminent",
-        "priority": "high",
-        "title": "Starting soon: UFC 333"
-      },
-      "status": "sent",
-      "updated": "2026-10-24T11:38:03.153827+00:00"
     },
     "ufc-600061268:eve": {
       "job": {
@@ -959,6 +937,15 @@
         "key": "digest:2026-12-07:1",
         "priority": "default",
         "title": "Cornerman morning \u2014 2026-12-07 (1/1)"
+      }
+    ],
+    "2026-12-08": [
+      {
+        "at": "2026-12-08T09:00:00-06:00",
+        "body": "Cornerman \u2014 Tuesday, December 08\nAll events in the next 48 hours; at least the next five when available.\n\n1. ONE Friday Fights 182 & The Inner Circle 42\nScheduled: Fri Dec 11, 5:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n2. ARES 46\nFirst broadcast: Fri Dec 11, 1:00 PM CST\nIncluded in your subscriptions\nLive event: Fri Dec 11, 1:00 PM CST \u2014 UFC Fight Pass (included)\n\n3. WOW 35\nFirst broadcast: Sat Dec 12, 2:00 PM CST\nIncluded in your subscriptions\nLive event: Sat Dec 12, 2:00 PM CST \u2014 UFC Fight Pass (included)\n\n4. UFC 335\nFirst broadcast: Sat Dec 12, 4:00 PM CST\nMain card: Sat Dec 12, 8:00 PM CST\nIncluded in your subscriptions\nMain card: Sat Dec 12, 8:00 PM CST \u2014 Paramount+ (included)\nPrelims: Sat Dec 12, 6:00 PM CST \u2014 Paramount+ (included)\nEarly prelims: Sat Dec 12, 4:00 PM CST \u2014 Paramount+ (included), UFC Fight Pass (included)\n\n5. ANTHONY PETTIS FC 27\nFirst broadcast: Sun Dec 13, 7:00 PM CST\nIncluded in your subscriptions\nLive event: Sun Dec 13, 7:00 PM CST \u2014 UFC Fight Pass (included)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-12-08:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-12-08 (1/1)"
       }
     ]
   },
