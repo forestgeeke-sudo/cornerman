@@ -473,17 +473,6 @@
       "status": "sent",
       "updated": "2026-12-07T16:17:15.012710+00:00"
     },
-    "ufc-600061267:eve": {
-      "job": {
-        "at": "2026-10-23T12:00:00-05:00",
-        "body": "UFC 333\nFirst broadcast: Sat Oct 24, 9:00 AM CDT\nMain card: Sat Oct 24, 1:00 PM CDT\nIncluded in your subscriptions\nMain card: Sat Oct 24, 1:00 PM CDT \u2014 Paramount+ (included)\nPrelims: Sat Oct 24, 11:00 AM CDT \u2014 Paramount+ (included)\nEarly prelims: Sat Oct 24, 9:00 AM CDT \u2014 Paramount+ (included), UFC Fight Pass (included)\nhttps://forestgeeke-sudo.github.io/cornerman/",
-        "key": "ufc-600061267:eve",
-        "priority": "default",
-        "title": "Tomorrow: UFC 333"
-      },
-      "status": "sent",
-      "updated": "2026-10-23T18:42:50.253914+00:00"
-    },
     "ufc-600061267:imminent": {
       "job": {
         "at": "2026-10-24T12:30:00+00:00",
@@ -585,15 +574,6 @@
     }
   },
   "digests": {
-    "2026-10-23": [
-      {
-        "at": "2026-10-23T09:00:00-05:00",
-        "body": "Cornerman \u2014 Friday, October 23\nAll events in the next 48 hours; at least the next five when available.\n\n1. LFA 244 \u2013 Woodley vs. Havener\n2026-10-23 \u2014 time unconfirmed\nOther service / separate payment\nMain card: time unconfirmed \u2014 VICE TV (separate payment), FloCombat (separate payment)\n\n2. COMBAT FC 14\nFirst broadcast: Fri Oct 23, 8:00 PM CDT\nIncluded in your subscriptions\nLive event: Fri Oct 23, 8:00 PM CDT \u2014 UFC Fight Pass (included)\n\n3. UFC 333\nFirst broadcast: Sat Oct 24, 9:00 AM CDT\nMain card: Sat Oct 24, 1:00 PM CDT\nIncluded in your subscriptions\nMain card: Sat Oct 24, 1:00 PM CDT \u2014 Paramount+ (included)\nPrelims: Sat Oct 24, 11:00 AM CDT \u2014 Paramount+ (included)\nEarly prelims: Sat Oct 24, 9:00 AM CDT \u2014 Paramount+ (included), UFC Fight Pass (included)\n\n4. WOW 33\nFirst broadcast: Sat Oct 24, 2:45 PM CDT\nIncluded in your subscriptions\nLive event: Sat Oct 24, 2:45 PM CDT \u2014 UFC Fight Pass (included)\n\n5. PETER WELCH\u2019S ATHLETICS: RISING STARS BOXING\nFirst broadcast: Sat Oct 24, 6:00 PM CDT\nIncluded in your subscriptions\nLive event: Sat Oct 24, 6:00 PM CDT \u2014 UFC Fight Pass (included)\n\n6. TUFF-N-UFF 158\nFirst broadcast: Sat Oct 24, 9:30 PM CDT\nIncluded in your subscriptions\nLive event: Sat Oct 24, 9:30 PM CDT \u2014 UFC Fight Pass (included)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
-        "key": "digest:2026-10-23:1",
-        "priority": "default",
-        "title": "Cornerman morning \u2014 2026-10-23 (1/1)"
-      }
-    ],
     "2026-10-24": [
       {
         "at": "2026-10-24T09:00:00-05:00",
