@@ -1,51 +1,51 @@
 {
- "verifiedAt": "2026-12-11T15:49:59Z",
+ "verifiedAt": "2026-12-12T05:48:36Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261211-20270609",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261212-20270610",
    "status": "ok",
    "found": 7,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261211-20270609",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261212-20270610",
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261211-20270609",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261212-20270610",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261211-20270609",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261212-20270610",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 7,
-   "retained": 1,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "found": 6,
+   "retained": 2,
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
@@ -80,12 +80,12 @@
   {
    "provider": "lux",
    "url": "https://luxfightleague.com/eventos/",
-   "status": "degraded",
+   "status": "failed",
    "found": 0,
    "retained": 0,
    "lastSuccess": null,
    "errors": [
-    "https://luxfightleague.com/eventos/lux-063-queretaro/"
+    "ValueError: Lux calendar event links missing"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
@@ -125,16 +125,16 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
    "provider": "fightpass",
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
-   "found": 10,
-   "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "found": 9,
+   "retained": 1,
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   },
   {
@@ -143,22 +143,11 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-11T15:49:59Z",
+   "lastSuccess": "2026-12-12T05:48:36Z",
    "errors": []
   }
  ],
  "promotions": [
-  {
-   "promotion": "ARES FC",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
-   ],
-   "gap": null
-  },
   {
    "promotion": "Anthony Pettis FC",
    "events": 1,
@@ -266,10 +255,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 8,
-   "next30Days": 4,
+   "events": 7,
+   "next30Days": 3,
    "watchable": 0,
-   "unconfirmed": 8,
+   "unconfirmed": 7,
    "sources": [
     "one"
    ],
