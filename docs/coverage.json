@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-14T07:47:32Z",
+ "verifiedAt": "2026-12-14T23:26:01Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -8,8 +8,8 @@
    "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261214-20270612",
    "status": "ok",
    "found": 8,
-   "retained": 1,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -36,7 +36,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -45,7 +45,7 @@
    "status": "ok",
    "found": 6,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -80,12 +80,12 @@
   {
    "provider": "lux",
    "url": "https://luxfightleague.com/eventos/",
-   "status": "failed",
+   "status": "degraded",
    "found": 0,
    "retained": 0,
    "lastSuccess": null,
    "errors": [
-    "ValueError: Lux calendar event links missing"
+    "https://luxfightleague.com/eventos/lux-063-queretaro/"
    ]
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -125,16 +125,16 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
    "provider": "fightpass",
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
-   "found": 6,
-   "retained": 3,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "found": 8,
+   "retained": 1,
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   },
   {
@@ -142,23 +142,12 @@
    "url": "https://www.ufc.com/events",
    "status": "ok",
    "found": 8,
-   "retained": 1,
-   "lastSuccess": "2026-12-14T07:47:32Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-14T23:26:01Z",
    "errors": []
   }
  ],
  "promotions": [
-  {
-   "promotion": "Anthony Pettis FC",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
-   ],
-   "gap": null
-  },
   {
    "promotion": "Battlefield Fight League",
    "events": 0,
@@ -312,18 +301,21 @@
    "unconfirmed": 1,
    "sources": [
     "espn:ufc",
+    "fightpass",
     "ufc"
    ],
    "gap": null
   },
   {
    "promotion": "UFC BJJ",
-   "events": 0,
+   "events": 1,
    "next30Days": 0,
-   "watchable": 0,
+   "watchable": 1,
    "unconfirmed": 0,
-   "sources": [],
-   "gap": "No upcoming listing verified by connected calendars; not proof of no events"
+   "sources": [
+    "fightpass"
+   ],
+   "gap": null
   },
   {
    "promotion": "UFC Fight Pass Invitational",
