@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-18T12:35:51Z",
+ "verifiedAt": "2026-12-18T21:54:34Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -7,9 +7,9 @@
    "provider": "espn:ufc",
    "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261218-20270616",
    "status": "ok",
-   "found": 8,
+   "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -18,7 +18,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -27,7 +27,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -36,16 +36,16 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 13,
-   "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "found": 12,
+   "retained": 1,
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -54,7 +54,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -63,7 +63,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -105,7 +105,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -125,7 +125,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 8,
    "retained": 1,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   },
   {
@@ -143,7 +143,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-18T12:35:51Z",
+   "lastSuccess": "2026-12-18T21:54:34Z",
    "errors": []
   }
  ],
@@ -233,10 +233,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 13,
-   "next30Days": 3,
+   "events": 12,
+   "next30Days": 2,
    "watchable": 0,
-   "unconfirmed": 13,
+   "unconfirmed": 12,
    "sources": [
     "one"
    ],
@@ -284,10 +284,10 @@
   },
   {
    "promotion": "UFC",
-   "events": 9,
+   "events": 10,
    "next30Days": 1,
    "watchable": 8,
-   "unconfirmed": 1,
+   "unconfirmed": 2,
    "sources": [
     "espn:ufc",
     "fightpass",
