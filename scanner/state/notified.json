@@ -473,6 +473,17 @@
       "status": "sent",
       "updated": "2026-12-17T15:22:10.859348+00:00"
     },
+    "digest:2026-12-18:1": {
+      "job": {
+        "at": "2026-12-18T09:00:00-06:00",
+        "body": "Cornerman \u2014 Friday, December 18\nAll events in the next 48 hours; at least the next five when available.\n\n1. CFFC 2026 Hall of Fame Dinner\n2026-12-18 \u2014 time unconfirmed\nViewing access unconfirmed\n\n2. LFA 248 \u2013 Costa vs. Hartshorn\nFirst broadcast: Fri Dec 18, 8:00 PM CST\nMain card: Fri Dec 18, 8:00 PM CST\nOther service / separate payment\nMain card: Fri Dec 18, 8:00 PM CST \u2014 VICE TV (separate payment), FloCombat (separate payment)\n\n3. ONE Fight Night 50: Bravo Vs. Kouyate\nScheduled: Fri Dec 18, 8:00 PM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n4. INKA MMA 64\nFirst broadcast: Fri Dec 18, 10:00 PM CST\nIncluded in your subscriptions\nLive event: Fri Dec 18, 10:00 PM CST \u2014 UFC Fight Pass (included)\n\n5. ZFN 05: INSU VS PEREIRA (KOREAN)\nFirst broadcast: Sat Dec 19, 4:00 AM CST\nIncluded in your subscriptions\nLive event: Sat Dec 19, 4:00 AM CST \u2014 UFC Fight Pass (included)\n\n6. PFL Lyon: Lapilus vs. McKee\nScheduled: Sat Dec 19, 10:00 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n7. CFFC 163\nScheduled: Sat Dec 19, 5:00 PM CST; broadcast time unconfirmed\nViewing access unconfirmed\nPrelims: time unconfirmed \u2014 service unconfirmed\nMain card: time unconfirmed \u2014 service unconfirmed\n\n8. CAGE FURY FC 163\nFirst broadcast: Sat Dec 19, 8:00 PM CST\nIncluded in your subscriptions\nLive event: Sat Dec 19, 8:00 PM CST \u2014 UFC Fight Pass (included)\n\n9. PANCRASE 369\nFirst broadcast: Sat Dec 19, 10:30 PM CST\nIncluded in your subscriptions\nLive event: Sat Dec 19, 10:30 PM CST \u2014 UFC Fight Pass (included)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-12-18:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-12-18 (1/1)"
+      },
+      "status": "pending",
+      "updated": "2026-12-18T18:22:58.755050+00:00"
+    },
     "ufc-600061268:eve": {
       "job": {
         "at": "2026-11-06T12:00:00-06:00",
@@ -926,6 +937,15 @@
         "key": "digest:2026-12-17:1",
         "priority": "default",
         "title": "Cornerman morning \u2014 2026-12-17 (1/1)"
+      }
+    ],
+    "2026-12-18": [
+      {
+        "at": "2026-12-18T09:00:00-06:00",
+        "body": "Cornerman \u2014 Friday, December 18\nAll events in the next 48 hours; at least the next five when available.\n\n1. CFFC 2026 Hall of Fame Dinner\n2026-12-18 \u2014 time unconfirmed\nViewing access unconfirmed\n\n2. LFA 248 \u2013 Costa vs. Hartshorn\nFirst broadcast: Fri Dec 18, 8:00 PM CST\nMain card: Fri Dec 18, 8:00 PM CST\nOther service / separate payment\nMain card: Fri Dec 18, 8:00 PM CST \u2014 VICE TV (separate payment), FloCombat (separate payment)\n\n3. ONE Fight Night 50: Bravo Vs. Kouyate\nScheduled: Fri Dec 18, 8:00 PM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n4. INKA MMA 64\nFirst broadcast: Fri Dec 18, 10:00 PM CST\nIncluded in your subscriptions\nLive event: Fri Dec 18, 10:00 PM CST \u2014 UFC Fight Pass (included)\n\n5. ZFN 05: INSU VS PEREIRA (KOREAN)\nFirst broadcast: Sat Dec 19, 4:00 AM CST\nIncluded in your subscriptions\nLive event: Sat Dec 19, 4:00 AM CST \u2014 UFC Fight Pass (included)\n\n6. PFL Lyon: Lapilus vs. McKee\nScheduled: Sat Dec 19, 10:00 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n7. CFFC 163\nScheduled: Sat Dec 19, 5:00 PM CST; broadcast time unconfirmed\nViewing access unconfirmed\nPrelims: time unconfirmed \u2014 service unconfirmed\nMain card: time unconfirmed \u2014 service unconfirmed\n\n8. CAGE FURY FC 163\nFirst broadcast: Sat Dec 19, 8:00 PM CST\nIncluded in your subscriptions\nLive event: Sat Dec 19, 8:00 PM CST \u2014 UFC Fight Pass (included)\n\n9. PANCRASE 369\nFirst broadcast: Sat Dec 19, 10:30 PM CST\nIncluded in your subscriptions\nLive event: Sat Dec 19, 10:30 PM CST \u2014 UFC Fight Pass (included)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-12-18:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-12-18 (1/1)"
       }
     ]
   },
