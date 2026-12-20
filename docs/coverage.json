@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-20T12:04:14Z",
+ "verifiedAt": "2026-12-20T17:15:56Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -29,7 +29,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -38,7 +38,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -46,8 +46,8 @@
    "url": "https://www.onefc.com/events/",
    "status": "ok",
    "found": 11,
-   "retained": 2,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "retained": 1,
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "found": 1,
    "retained": 1,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -107,7 +107,7 @@
    "status": "ok",
    "found": 2,
    "retained": 2,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -127,7 +127,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -136,7 +136,7 @@
    "status": "ok",
    "found": 4,
    "retained": 4,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   },
   {
@@ -145,7 +145,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-20T12:04:14Z",
+   "lastSuccess": "2026-12-20T17:15:56Z",
    "errors": []
   }
  ],
@@ -228,17 +228,6 @@
    "unconfirmed": 11,
    "sources": [
     "one"
-   ],
-   "gap": null
-  },
-  {
-   "promotion": "Pancrase",
-   "events": 1,
-   "next30Days": 1,
-   "watchable": 1,
-   "unconfirmed": 0,
-   "sources": [
-    "fightpass"
    ],
    "gap": null
   },
