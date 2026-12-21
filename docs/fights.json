@@ -1,6 +1,6 @@
 {
  "schemaVersion": 2,
- "generated": "2026-12-20T21:30:26Z",
+ "generated": "2026-12-21T05:27:56Z",
  "region": "US",
  "timezone": "America/Chicago",
  "subscriptions": [
@@ -12,21 +12,21 @@
  ],
  "counts": {
   "grappling": 3,
-  "mma": 27
+  "mma": 61
  },
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261221-20270619",
    "status": "ok",
    "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261221-20270619",
    "status": "failed",
    "found": 0,
    "retained": 1,
@@ -37,29 +37,29 @@
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261221-20270619",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261221-20270619",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 11,
+   "found": 45,
    "retained": 1,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -67,8 +67,8 @@
    "url": "https://www.lfa.com/events/",
    "status": "ok",
    "found": 1,
-   "retained": 1,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -77,7 +77,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -118,8 +118,8 @@
    "url": "https://cffc.tv/tickets",
    "status": "ok",
    "found": 2,
-   "retained": 2,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "retained": 1,
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -139,7 +139,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -147,8 +147,8 @@
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
    "found": 4,
-   "retained": 4,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "retained": 3,
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -157,7 +157,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   }
  ],
@@ -181,7 +181,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cffc-bjj-cage-fury-pro-grappling-19-december-29-2026-2300-arena-philadelphia-pa-bjj-jiu-jitsu-matches-show",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2026-12-30T00:00:00Z",
@@ -194,7 +194,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cffc-bjj-cage-fury-pro-grappling-19-december-29-2026-2300-arena-philadelphia-pa-bjj-jiu-jitsu-matches-show",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2026-12-30T02:00:00Z",
@@ -213,12 +213,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "cffc",
      "url": "https://cffc.tv/tickets/cffc-bjj-cage-fury-pro-grappling-19-december-29-2026-2300-arena-philadelphia-pa-bjj-jiu-jitsu-matches-show",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
@@ -251,7 +251,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/323513",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -279,12 +279,12 @@
    "status": "scheduled",
    "scheduledEnd": "2026-12-30T07:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/323513",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included"
@@ -325,7 +325,7 @@
       }
      ],
      "sourceUrl": "https://www.lfa.com/event/lfa-249-prior-lake-minnesota/",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -360,12 +360,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "lfa",
      "url": "https://www.lfa.com/event/lfa-249-prior-lake-minnesota/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "other_service"
@@ -399,12 +399,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-samurai-7/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-samurai-7/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -438,7 +438,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -459,7 +459,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -833,17 +833,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062421/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-january-16-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included",
@@ -878,7 +878,7 @@
       }
      ],
      "sourceUrl": "https://ufcfightpass.com/live/324002",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -906,26 +906,67 @@
    "status": "scheduled",
    "scheduledEnd": "2027-01-22T06:00:00Z",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/324002",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
+  },
+  {
+   "id": "one-20270122-the-inner-circle-44",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 44",
+   "headline": "The Inner Circle 44",
+   "date": "2027-01-22T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-01-22T11:30:00Z",
+   "eventDay": "2027-01-22",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-44/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-44/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
   },
   {
    "id": "one-20270122-one-friday-fights-184",
    "sport": "mma",
    "org": "ONE",
    "tier": "contender",
-   "name": "ONE Friday Fights 184 & The Inner Circle 44",
-   "headline": "ONE Friday Fights 184 & The Inner Circle 44",
-   "date": "2027-01-22T11:30:00Z",
+   "name": "ONE Friday Fights 184",
+   "headline": "ONE Friday Fights 184",
+   "date": "2027-01-22T13:30:00Z",
    "datePrecision": "time",
-   "scheduledStart": "2027-01-22T11:30:00Z",
+   "scheduledStart": "2027-01-22T13:30:00Z",
    "eventDay": "2027-01-22",
    "segments": [],
    "coverageComplete": false,
@@ -945,12 +986,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-184/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-184/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -984,7 +1025,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1005,7 +1046,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1353,17 +1394,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062900/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-january-23-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included",
@@ -1371,15 +1412,56 @@
    "mainCardStart": "2027-01-24T01:00:00Z"
   },
   {
+   "id": "one-20270129-the-inner-circle-45",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 45",
+   "headline": "The Inner Circle 45",
+   "date": "2027-01-29T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-01-29T11:30:00Z",
+   "eventDay": "2027-01-29",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-45/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-45/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
    "id": "one-20270129-one-friday-fights-185",
    "sport": "mma",
    "org": "ONE",
    "tier": "contender",
-   "name": "ONE Friday Fights 185 & The Inner Circle 45",
-   "headline": "ONE Friday Fights 185 & The Inner Circle 45",
-   "date": "2027-01-29T11:30:00Z",
+   "name": "ONE Friday Fights 185",
+   "headline": "ONE Friday Fights 185",
+   "date": "2027-01-29T13:30:00Z",
    "datePrecision": "time",
-   "scheduledStart": "2027-01-29T11:30:00Z",
+   "scheduledStart": "2027-01-29T13:30:00Z",
    "eventDay": "2027-01-29",
    "segments": [],
    "coverageComplete": false,
@@ -1399,12 +1481,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-185/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-185/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -1430,7 +1512,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cage-fury-164-january-29-2027-hard-rock-casino-northern-indiana-mma-fights-show-event-tickets-things-to-do",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2027-01-30T00:00:00Z",
@@ -1443,7 +1525,7 @@
      "start": null,
      "platforms": [],
      "sourceUrl": "https://cffc.tv/tickets/cage-fury-164-january-29-2027-hard-rock-casino-northern-indiana-mma-fights-show-event-tickets-things-to-do",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "scheduledStart": "2027-01-30T02:00:00Z",
@@ -1462,12 +1544,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "cffc",
      "url": "https://cffc.tv/tickets/cage-fury-164-january-29-2027-hard-rock-casino-northern-indiana-mma-fights-show-event-tickets-things-to-do",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
@@ -1501,12 +1583,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/onefightnight51/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/onefightnight51/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -1548,7 +1630,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1569,7 +1651,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1590,7 +1672,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -1868,22 +1950,22 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-336",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062191/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/324037",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-336",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "scheduledEnd": "2027-01-30T23:00:00Z",
@@ -1892,15 +1974,56 @@
    "mainCardStart": "2027-01-31T01:00:00Z"
   },
   {
+   "id": "one-20270205-the-inner-circle-46",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 46",
+   "headline": "The Inner Circle 46",
+   "date": "2027-02-05T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-02-05T11:30:00Z",
+   "eventDay": "2027-02-05",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-46/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-46/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
    "id": "one-20270205-one-friday-fights-186",
    "sport": "mma",
    "org": "ONE",
    "tier": "contender",
-   "name": "ONE Friday Fights 186 & The Inner Circle 46",
-   "headline": "ONE Friday Fights 186 & The Inner Circle 46",
-   "date": "2027-02-05T11:30:00Z",
+   "name": "ONE Friday Fights 186",
+   "headline": "ONE Friday Fights 186",
+   "date": "2027-02-05T13:30:00Z",
    "datePrecision": "time",
-   "scheduledStart": "2027-02-05T11:30:00Z",
+   "scheduledStart": "2027-02-05T13:30:00Z",
    "eventDay": "2027-02-05",
    "segments": [],
    "coverageComplete": false,
@@ -1920,12 +2043,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-186/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-186/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -1956,12 +2079,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-114-sydney/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
@@ -1993,7 +2116,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2014,7 +2137,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2388,17 +2511,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062420/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-february-06-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included",
@@ -2434,12 +2557,53 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-samurai-8/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-samurai-8/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270212-the-inner-circle-47",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 47",
+   "headline": "The Inner Circle 47",
+   "date": "2027-02-12T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-02-12T11:30:00Z",
+   "eventDay": "2027-02-12",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-47/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-47/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -2451,11 +2615,11 @@
    "sport": "mma",
    "org": "ONE",
    "tier": "contender",
-   "name": "ONE Friday Fights 187 & The Inner Circle 47",
-   "headline": "ONE Friday Fights 187 & The Inner Circle 47",
-   "date": "2027-02-12T11:30:00Z",
+   "name": "ONE Friday Fights 187",
+   "headline": "ONE Friday Fights 187",
+   "date": "2027-02-12T13:30:00Z",
    "datePrecision": "time",
-   "scheduledStart": "2027-02-12T11:30:00Z",
+   "scheduledStart": "2027-02-12T13:30:00Z",
    "eventDay": "2027-02-12",
    "segments": [],
    "coverageComplete": false,
@@ -2475,12 +2639,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-187/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-187/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -2511,12 +2675,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-115-geelong/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
@@ -2548,7 +2712,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2569,7 +2733,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -2839,17 +3003,17 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062901/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-february-13-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included",
@@ -2857,15 +3021,56 @@
    "mainCardStart": "2027-02-14T01:00:00Z"
   },
   {
+   "id": "one-20270219-the-inner-circle-48",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 48",
+   "headline": "The Inner Circle 48",
+   "date": "2027-02-19T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-02-19T11:30:00Z",
+   "eventDay": "2027-02-19",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-48/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-48/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
    "id": "one-20270219-one-friday-fights-188",
    "sport": "mma",
    "org": "ONE",
    "tier": "contender",
-   "name": "ONE Friday Fights 188 & The Inner Circle 48",
-   "headline": "ONE Friday Fights 188 & The Inner Circle 48",
-   "date": "2027-02-19T11:30:00Z",
+   "name": "ONE Friday Fights 188",
+   "headline": "ONE Friday Fights 188",
+   "date": "2027-02-19T13:30:00Z",
    "datePrecision": "time",
-   "scheduledStart": "2027-02-19T11:30:00Z",
+   "scheduledStart": "2027-02-19T13:30:00Z",
    "eventDay": "2027-02-19",
    "segments": [],
    "coverageComplete": false,
@@ -2885,12 +3090,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-188/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-188/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -2921,12 +3126,12 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-116-perth/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
@@ -2960,12 +3165,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/onefightnight52/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/onefightnight52/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -2999,7 +3204,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-337",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3020,7 +3225,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-337",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3342,22 +3547,22 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-337",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600062902/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "fightpass",
      "url": "https://ufcfightpass.com/live/324240",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-337",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "scheduledEnd": "2027-02-20T23:00:00Z",
@@ -3366,15 +3571,56 @@
    "mainCardStart": "2027-02-21T01:00:00Z"
   },
   {
+   "id": "one-20270226-the-inner-circle-49",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 49",
+   "headline": "The Inner Circle 49",
+   "date": "2027-02-26T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-02-26T11:30:00Z",
+   "eventDay": "2027-02-26",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-49/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-49/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
    "id": "one-20270226-one-friday-fights-189",
    "sport": "mma",
    "org": "ONE",
    "tier": "contender",
-   "name": "ONE Friday Fights 189 & The Inner Circle 49",
-   "headline": "ONE Friday Fights 189 & The Inner Circle 49",
-   "date": "2027-02-26T11:30:00Z",
+   "name": "ONE Friday Fights 189",
+   "headline": "ONE Friday Fights 189",
+   "date": "2027-02-26T13:30:00Z",
    "datePrecision": "time",
-   "scheduledStart": "2027-02-26T11:30:00Z",
+   "scheduledStart": "2027-02-26T13:30:00Z",
    "eventDay": "2027-02-26",
    "segments": [],
    "coverageComplete": false,
@@ -3394,12 +3640,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one-friday-fights-189/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one-friday-fights-189/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -3433,7 +3679,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3454,7 +3700,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3542,22 +3788,145 @@
    "note": null,
    "link": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600063620/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     },
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-february-27-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included",
    "earliestBroadcastStart": "2027-02-27T22:00:00Z",
    "mainCardStart": "2027-02-28T01:00:00Z"
+  },
+  {
+   "id": "one-20270305-the-inner-circle-50",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 50",
+   "headline": "The Inner Circle 50",
+   "date": "2027-03-05T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-05T11:30:00Z",
+   "eventDay": "2027-03-05",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-50/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-50/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270305-one-friday-fights-190",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 190",
+   "headline": "ONE Friday Fights 190",
+   "date": "2027-03-05T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-05T13:30:00Z",
+   "eventDay": "2027-03-05",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-190/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-190/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270306-onefightnight53",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "ONE Fight Night 53",
+   "headline": "ONE Fight Night 53",
+   "date": "2027-03-06T02:00:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-06T02:00:00Z",
+   "eventDay": "2027-03-06",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/onefightnight53/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/onefightnight53/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
   },
   {
    "id": "ufc-fight-night-92cecb7f",
@@ -3587,7 +3956,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3608,7 +3977,7 @@
       }
      ],
      "sourceUrl": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z",
+     "verifiedAt": "2026-12-21T05:27:56Z",
      "region": "US",
      "complete": false,
      "stale": false,
@@ -3635,15 +4004,97 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "ufc",
      "url": "https://www.ufc.com/event/ufc-fight-night-march-06-2027",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "included"
+  },
+  {
+   "id": "one-20270312-the-inner-circle-51",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 51",
+   "headline": "The Inner Circle 51",
+   "date": "2027-03-12T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-12T11:30:00Z",
+   "eventDay": "2027-03-12",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-51/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-51/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270312-one-friday-fights-191",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 191",
+   "headline": "ONE Friday Fights 191",
+   "date": "2027-03-12T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-12T13:30:00Z",
+   "eventDay": "2027-03-12",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-191/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-191/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
   },
   {
    "id": "eternal-mma-117-gold-coast-c1517b64",
@@ -3669,15 +4120,138 @@
    "note": null,
    "status": "scheduled",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "eternal",
      "url": "https://eternalmma.com/events/eternal-mma-117-gold-coast/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed"
+  },
+  {
+   "id": "one-20270319-the-inner-circle-52",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 52",
+   "headline": "The Inner Circle 52",
+   "date": "2027-03-19T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-19T11:30:00Z",
+   "eventDay": "2027-03-19",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-52/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-52/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270319-one-friday-fights-192",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 192",
+   "headline": "ONE Friday Fights 192",
+   "date": "2027-03-19T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-19T13:30:00Z",
+   "eventDay": "2027-03-19",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-192/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-192/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270320-one-samurai-9",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "ONE SAMURAI 9",
+   "headline": "ONE SAMURAI 9",
+   "date": "2027-03-20T08:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-03-20T08:30:00Z",
+   "eventDay": "2027-03-20",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "EBARA WAVE Arena Ota",
+   "location": "Tokyo",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-samurai-9/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-samurai-9/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
   },
   {
    "id": "ufc-600063764",
@@ -3771,12 +4345,12 @@
    "note": null,
    "link": "https://www.espn.com/mma/fightcenter/_/id/600063764/league/ufc",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600063764/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -3812,12 +4386,12 @@
    "note": null,
    "link": "https://www.onefc.com/events/one174/",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "one",
      "url": "https://www.onefc.com/events/one174/",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",
@@ -3916,12 +4490,832 @@
    "note": null,
    "link": "https://www.espn.com/mma/fightcenter/_/id/600063640/league/ufc",
    "sourceStale": false,
-   "lastSeen": "2026-12-20T21:30:26Z",
+   "lastSeen": "2026-12-21T05:27:56Z",
    "sources": [
     {
      "provider": "espn:ufc",
      "url": "https://www.espn.com/mma/fightcenter/_/id/600063640/league/ufc",
-     "verifiedAt": "2026-12-20T21:30:26Z"
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270402-the-inner-circle-53",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 53",
+   "headline": "The Inner Circle 53",
+   "date": "2027-04-02T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-02T11:30:00Z",
+   "eventDay": "2027-04-02",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-53/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-53/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270402-one-friday-fights-193",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 193",
+   "headline": "ONE Friday Fights 193",
+   "date": "2027-04-02T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-02T13:30:00Z",
+   "eventDay": "2027-04-02",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-193/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-193/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270409-the-inner-circle-54",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 54",
+   "headline": "The Inner Circle 54",
+   "date": "2027-04-09T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-09T11:30:00Z",
+   "eventDay": "2027-04-09",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-54/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-54/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270409-one-friday-fights-194",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 194",
+   "headline": "ONE Friday Fights 194",
+   "date": "2027-04-09T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-09T13:30:00Z",
+   "eventDay": "2027-04-09",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-194/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-194/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270410-onefightnight54",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "ONE Fight Night 54",
+   "headline": "ONE Fight Night 54",
+   "date": "2027-04-10T02:00:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-10T02:00:00Z",
+   "eventDay": "2027-04-10",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/onefightnight54/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/onefightnight54/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270423-the-inner-circle-55",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 55",
+   "headline": "The Inner Circle 55",
+   "date": "2027-04-23T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-23T11:30:00Z",
+   "eventDay": "2027-04-23",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-55/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-55/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270423-one-friday-fights-195",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 195",
+   "headline": "ONE Friday Fights 195",
+   "date": "2027-04-23T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-23T13:30:00Z",
+   "eventDay": "2027-04-23",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-195/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-195/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270429-one-samurai-10",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "ONE SAMURAI 10",
+   "headline": "ONE SAMURAI 10",
+   "date": "2027-04-29T08:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-29T08:30:00Z",
+   "eventDay": "2027-04-29",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "GLION Arena",
+   "location": "Kobe",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-samurai-10/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-samurai-10/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270430-the-inner-circle-56",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 56",
+   "headline": "The Inner Circle 56",
+   "date": "2027-04-30T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-30T11:30:00Z",
+   "eventDay": "2027-04-30",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-56/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-56/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270430-one-friday-fights-196",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 196",
+   "headline": "ONE Friday Fights 196",
+   "date": "2027-04-30T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-04-30T13:30:00Z",
+   "eventDay": "2027-04-30",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-196/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-196/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270505-one-samurai-11",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "ONE SAMURAI 11",
+   "headline": "ONE SAMURAI 11",
+   "date": "2027-05-05T08:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-05T08:30:00Z",
+   "eventDay": "2027-05-05",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Yokohama Buntai",
+   "location": "Yokohama",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-samurai-11/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-samurai-11/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270507-the-inner-circle-57",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 57",
+   "headline": "The Inner Circle 57",
+   "date": "2027-05-07T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-07T11:30:00Z",
+   "eventDay": "2027-05-07",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-57/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-57/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270507-one-friday-fights-197",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 197",
+   "headline": "ONE Friday Fights 197",
+   "date": "2027-05-07T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-07T13:30:00Z",
+   "eventDay": "2027-05-07",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-197/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-197/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270514-the-inner-circle-58",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 58",
+   "headline": "The Inner Circle 58",
+   "date": "2027-05-14T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-14T11:30:00Z",
+   "eventDay": "2027-05-14",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-58/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-58/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270514-one-friday-fights-198",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 198",
+   "headline": "ONE Friday Fights 198",
+   "date": "2027-05-14T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-14T13:30:00Z",
+   "eventDay": "2027-05-14",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-198/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-198/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270515-onefightnight55",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "ONE Fight Night 55",
+   "headline": "ONE Fight Night 55",
+   "date": "2027-05-15T02:00:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-15T02:00:00Z",
+   "eventDay": "2027-05-15",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/onefightnight55/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/onefightnight55/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270521-the-inner-circle-59",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 59",
+   "headline": "The Inner Circle 59",
+   "date": "2027-05-21T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-21T11:30:00Z",
+   "eventDay": "2027-05-21",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/the-inner-circle-59/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/the-inner-circle-59/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270521-one-friday-fights-199",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 199",
+   "headline": "ONE Friday Fights 199",
+   "date": "2027-05-21T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-21T13:30:00Z",
+   "eventDay": "2027-05-21",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-199/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-199/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270528-one-friday-fights-200",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "other",
+   "name": "The Inner Circle 60",
+   "headline": "The Inner Circle 60",
+   "date": "2027-05-28T11:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-28T11:30:00Z",
+   "eventDay": "2027-05-28",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "Prime Video",
+     "url": "https://www.amazon.com/gp/video/storefront",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-200/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-200/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
+    }
+   ],
+   "availability": "unconfirmed",
+   "earliestBroadcastStart": null,
+   "mainCardStart": null
+  },
+  {
+   "id": "one-20270528-one-friday-fights-200-2",
+   "sport": "mma",
+   "org": "ONE",
+   "tier": "contender",
+   "name": "ONE Friday Fights 200",
+   "headline": "ONE Friday Fights 200",
+   "date": "2027-05-28T13:30:00Z",
+   "datePrecision": "time",
+   "scheduledStart": "2027-05-28T13:30:00Z",
+   "eventDay": "2027-05-28",
+   "segments": [],
+   "coverageComplete": false,
+   "venue": "Lumpinee Stadium",
+   "location": "Bangkok",
+   "watch": [
+    {
+     "name": "YouTube",
+     "url": "https://www.youtube.com/",
+     "kind": "streaming",
+     "confirmed": false,
+     "covered": false
+    }
+   ],
+   "card": [],
+   "art": null,
+   "note": null,
+   "link": "https://www.onefc.com/events/one-friday-fights-200-2/",
+   "sourceStale": false,
+   "lastSeen": "2026-12-21T05:27:56Z",
+   "sources": [
+    {
+     "provider": "one",
+     "url": "https://www.onefc.com/events/one-friday-fights-200-2/",
+     "verifiedAt": "2026-12-21T05:27:56Z"
     }
    ],
    "availability": "unconfirmed",

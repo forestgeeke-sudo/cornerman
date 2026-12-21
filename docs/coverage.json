@@ -1,20 +1,20 @@
 {
- "verifiedAt": "2026-12-20T21:30:26Z",
+ "verifiedAt": "2026-12-21T05:27:56Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261221-20270619",
    "status": "ok",
    "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261221-20270619",
    "status": "failed",
    "found": 0,
    "retained": 1,
@@ -25,29 +25,29 @@
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261221-20270619",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261220-20270618",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261221-20270619",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 11,
+   "found": 45,
    "retained": 1,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -55,8 +55,8 @@
    "url": "https://www.lfa.com/events/",
    "status": "ok",
    "found": 1,
-   "retained": 1,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "retained": 0,
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -106,8 +106,8 @@
    "url": "https://cffc.tv/tickets",
    "status": "ok",
    "found": 2,
-   "retained": 2,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "retained": 1,
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -127,7 +127,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -135,8 +135,8 @@
    "url": "https://ufcfightpass.com/upcoming",
    "status": "ok",
    "found": 4,
-   "retained": 4,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "retained": 3,
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   },
   {
@@ -145,7 +145,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-20T21:30:26Z",
+   "lastSuccess": "2026-12-21T05:27:56Z",
    "errors": []
   }
  ],
@@ -222,10 +222,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 11,
+   "events": 45,
    "next30Days": 1,
    "watchable": 0,
-   "unconfirmed": 11,
+   "unconfirmed": 45,
    "sources": [
     "one"
    ],
