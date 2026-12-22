@@ -462,6 +462,17 @@
       "status": "sent",
       "updated": "2026-12-21T16:13:32.768272+00:00"
     },
+    "digest:2026-12-22:1": {
+      "job": {
+        "at": "2026-12-22T09:00:00-06:00",
+        "body": "Cornerman \u2014 Tuesday, December 22\nAll events in the next 48 hours; at least the next five when available.\n\n1. CFFC BJJ & Pro Grappling 19\nScheduled: Tue Dec 29, 6:00 PM CST; broadcast time unconfirmed\nViewing access unconfirmed\nPrelims: time unconfirmed \u2014 service unconfirmed\nMain card: time unconfirmed \u2014 service unconfirmed\n\n2. CFFC BJJ 19\nFirst broadcast: Tue Dec 29, 8:00 PM CST\nIncluded in your subscriptions\nLive event: Tue Dec 29, 8:00 PM CST \u2014 UFC Fight Pass (included)\n\n3. LFA 249 \u2013 Prior Lake, Minnesota\n2027-01-15 \u2014 time unconfirmed\nOther service / separate payment\nMain card: time unconfirmed \u2014 VICE TV (separate payment), FloCombat (separate payment)\n\n4. ONE SAMURAI 7\nScheduled: Sat Jan 16, 2:00 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n5. UFC Fight Night\nFirst broadcast: Sat Jan 16, 4:00 PM CST\nMain card: Sat Jan 16, 7:00 PM CST\nIncluded in your subscriptions\nMain card: Sat Jan 16, 7:00 PM CST \u2014 Paramount+ (included)\nPrelims: Sat Jan 16, 4:00 PM CST \u2014 Paramount+ (included)\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-12-22:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-12-22 (1/1)"
+      },
+      "status": "pending",
+      "updated": "2026-12-22T19:38:11.366620+00:00"
+    },
     "ufc-600061268:imminent": {
       "job": {
         "at": "2026-11-07T20:30:00+00:00",
