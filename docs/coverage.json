@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-22T13:53:57Z",
+ "verifiedAt": "2026-12-22T22:59:21Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -29,7 +29,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -38,16 +38,16 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 45,
+   "found": 52,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -107,7 +107,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -127,7 +127,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -136,7 +136,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   },
   {
@@ -145,7 +145,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-22T13:53:57Z",
+   "lastSuccess": "2026-12-22T22:59:21Z",
    "errors": []
   }
  ],
@@ -222,10 +222,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 45,
+   "events": 52,
    "next30Days": 1,
    "watchable": 0,
-   "unconfirmed": 45,
+   "unconfirmed": 52,
    "sources": [
     "one"
    ],
