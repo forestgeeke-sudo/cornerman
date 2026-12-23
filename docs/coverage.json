@@ -1,20 +1,20 @@
 {
- "verifiedAt": "2026-12-22T22:59:21Z",
+ "verifiedAt": "2026-12-23T05:54:07Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261222-20270620",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261223-20270621",
    "status": "ok",
    "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261222-20270620",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261223-20270621",
    "status": "failed",
    "found": 0,
    "retained": 1,
@@ -25,20 +25,20 @@
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261222-20270620",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261223-20270621",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261222-20270620",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261223-20270621",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
@@ -47,7 +47,7 @@
    "status": "ok",
    "found": 52,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
@@ -107,19 +107,17 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
    "provider": "bfl",
    "url": "https://battlefieldfl.com/bfl-event-type/upcoming-events/",
-   "status": "failed",
-   "found": 0,
+   "status": "ok",
+   "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-05T17:29:40Z",
-   "errors": [
-    "ValueError: BFL upcoming event/date contract missing"
-   ]
+   "lastSuccess": "2026-12-23T05:54:07Z",
+   "errors": []
   },
   {
    "provider": "ufc-bjj",
@@ -127,7 +125,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
@@ -136,7 +134,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   },
   {
@@ -145,19 +143,21 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-22T22:59:21Z",
+   "lastSuccess": "2026-12-23T05:54:07Z",
    "errors": []
   }
  ],
  "promotions": [
   {
    "promotion": "Battlefield Fight League",
-   "events": 0,
+   "events": 1,
    "next30Days": 0,
-   "watchable": 0,
+   "watchable": 1,
    "unconfirmed": 0,
-   "sources": [],
-   "gap": "No upcoming listing verified by connected calendars; not proof of no events"
+   "sources": [
+    "bfl"
+   ],
+   "gap": null
   },
   {
    "promotion": "CFFC",
@@ -223,7 +223,7 @@
   {
    "promotion": "ONE",
    "events": 52,
-   "next30Days": 1,
+   "next30Days": 3,
    "watchable": 0,
    "unconfirmed": 52,
    "sources": [
@@ -265,7 +265,7 @@
   {
    "promotion": "UFC BJJ",
    "events": 1,
-   "next30Days": 0,
+   "next30Days": 1,
    "watchable": 0,
    "unconfirmed": 1,
    "sources": [
