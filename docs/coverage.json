@@ -1,20 +1,20 @@
 {
- "verifiedAt": "2026-12-24T22:48:30Z",
+ "verifiedAt": "2026-12-25T05:53:09Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
   {
    "provider": "espn:ufc",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261224-20270622",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261225-20270623",
    "status": "ok",
    "found": 9,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
    "provider": "espn:pfl",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261224-20270622",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/pfl/scoreboard?dates=20261225-20270623",
    "status": "failed",
    "found": 0,
    "retained": 1,
@@ -25,20 +25,20 @@
   },
   {
    "provider": "espn:bellator",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261224-20270622",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/bellator/scoreboard?dates=20261225-20270623",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
    "provider": "espn:other",
-   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261224-20270622",
+   "url": "https://site.api.espn.com/apis/site/v2/sports/mma/other/scoreboard?dates=20261225-20270623",
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -47,7 +47,7 @@
    "status": "ok",
    "found": 52,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -107,7 +107,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -116,7 +116,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -125,7 +125,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   },
   {
@@ -143,7 +143,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-24T22:48:30Z",
+   "lastSuccess": "2026-12-25T05:53:09Z",
    "errors": []
   }
  ],
