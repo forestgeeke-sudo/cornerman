@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-25T22:10:51Z",
+ "verifiedAt": "2026-12-25T22:48:35Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -7,9 +7,9 @@
    "provider": "espn:ufc",
    "url": "https://site.api.espn.com/apis/site/v2/sports/mma/ufc/scoreboard?dates=20261225-20270623",
    "status": "ok",
-   "found": 9,
+   "found": 10,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -29,7 +29,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -38,7 +38,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -47,7 +47,7 @@
    "status": "ok",
    "found": 52,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -107,7 +107,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -116,7 +116,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -125,7 +125,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   },
   {
@@ -143,7 +143,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-25T22:10:51Z",
+   "lastSuccess": "2026-12-25T22:48:35Z",
    "errors": []
   }
  ],
