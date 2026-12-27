@@ -1,5 +1,5 @@
 {
- "verifiedAt": "2026-12-27T13:05:42Z",
+ "verifiedAt": "2026-12-27T19:08:59Z",
  "horizonDays": 180,
  "priorityDays": 30,
  "providers": [
@@ -9,7 +9,7 @@
    "status": "ok",
    "found": 10,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -29,7 +29,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -38,16 +38,16 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
    "provider": "one",
    "url": "https://www.onefc.com/events/",
    "status": "ok",
-   "found": 53,
+   "found": 54,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -56,7 +56,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -65,7 +65,7 @@
    "status": "ok",
    "found": 4,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -107,7 +107,7 @@
    "status": "ok",
    "found": 2,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -116,7 +116,7 @@
    "status": "ok",
    "found": 1,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -125,7 +125,7 @@
    "status": "ok",
    "found": 0,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -134,7 +134,7 @@
    "status": "ok",
    "found": 5,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   },
   {
@@ -143,7 +143,7 @@
    "status": "ok",
    "found": 8,
    "retained": 0,
-   "lastSuccess": "2026-12-27T13:05:42Z",
+   "lastSuccess": "2026-12-27T19:08:59Z",
    "errors": []
   }
  ],
@@ -233,10 +233,10 @@
   },
   {
    "promotion": "ONE",
-   "events": 53,
+   "events": 54,
    "next30Days": 3,
    "watchable": 0,
-   "unconfirmed": 53,
+   "unconfirmed": 54,
    "sources": [
     "one"
    ],
