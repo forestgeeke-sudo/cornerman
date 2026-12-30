@@ -462,6 +462,17 @@
       "status": "sent",
       "updated": "2026-12-29T13:58:15.626366+00:00"
     },
+    "digest:2026-12-30:1": {
+      "job": {
+        "at": "2026-12-30T09:00:00-06:00",
+        "body": "Cornerman \u2014 Wednesday, December 30\nAll events in the next 48 hours; at least the next five when available.\n\n1. LFA 249 \u2013 Gennrich vs. Smith\nFirst broadcast: Fri Jan 15, 8:00 PM CST\nMain card: Fri Jan 15, 8:00 PM CST\nOther service / separate payment\nMain card: Fri Jan 15, 8:00 PM CST \u2014 VICE TV (separate payment), FloCombat (separate payment)\n\n2. ONE SAMURAI 7\nScheduled: Sat Jan 16, 2:00 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\n3. UFC Fight Night\nFirst broadcast: Sat Jan 16, 4:00 PM CST\nMain card: Sat Jan 16, 7:00 PM CST\nIncluded in your subscriptions\nMain card: Sat Jan 16, 7:00 PM CST \u2014 Paramount+ (included)\nPrelims: Sat Jan 16, 4:00 PM CST \u2014 Paramount+ (included)\n\n4. UFC BJJ 15\nFirst broadcast: Thu Jan 21, 7:00 PM CST\nViewing access unconfirmed\nLive event: Thu Jan 21, 7:00 PM CST \u2014 UFC Fight Pass (unconfirmed)\n\n5. The Inner Circle 44\nScheduled: Fri Jan 22, 5:30 AM CST; broadcast time unconfirmed\nViewing access unconfirmed\n\nhttps://forestgeeke-sudo.github.io/cornerman/",
+        "key": "digest:2026-12-30:1",
+        "priority": "default",
+        "title": "Cornerman morning \u2014 2026-12-30 (1/1)"
+      },
+      "status": "pending",
+      "updated": "2026-12-30T18:01:30.048261+00:00"
+    },
     "ufc-600061665:eve": {
       "job": {
         "at": "2026-11-20T12:00:00-06:00",
